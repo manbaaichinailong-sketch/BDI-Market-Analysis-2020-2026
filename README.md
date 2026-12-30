@@ -1,4 +1,8 @@
-# Dry Bulk Shipping Market Analysis Based on BDI (2020-2026)
+# 干散货运价周期与供需分析（BDI）
+
+基于 2020 年 1 月至 2026 年 7 月的波罗的海干散货指数月度数据，结合大宗货物运输需求、船舶供给与港口拥堵，分析运价在不同阶段的变化。
+
+**Dry Bulk Shipping Market Analysis Based on BDI (2020-2026)**
 
 ![Python tests](https://github.com/manbaaichinailong-sketch/BDI-Market-Analysis-2020-2026/actions/workflows/python-tests.yml/badge.svg)
 
